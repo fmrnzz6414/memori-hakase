@@ -2,13 +2,17 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="めもり">
 <meta name="theme-color" content="#f2f8f4">
 <title>めもり はかせ</title>
+<!-- アイコン：パソコンのタブは埋め込み画像、スマホのホーム画面は同じフォルダの画像（icon-180.png・icon-192.png） -->
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <style>
 :root{--bg:#f2f8f4;--card:#fff;--ink:#253229;--mut:#6c7c71;--line:#d9e6dd;--acc:#14946b;--acc2:#2f7fd8;--warm:#e2483d;--ok:#23955a;--ng:#d6453b;--gold:#d49a00;--soft:#e3f3ea;--soft2:#fff1dc;--cellbg:#ecf2ee;--ruler:#fff3c4;--water:#7cc4f2;--tape:#ff9f43;--shadow:0 2px 0 rgba(0,0,0,.05)}
 @media (prefers-color-scheme:dark){:root:not(.light){--bg:#191e1b;--card:#262c28;--ink:#edf3ef;--mut:#9caba1;--line:#38423c;--acc:#3cc795;--acc2:#5aa2ff;--warm:#ff6b5e;--ok:#4cc683;--ng:#ff6b5e;--gold:#ffc83a;--soft:#22382c;--soft2:#3a3128;--cellbg:#313a34;--ruler:#5a5226;--water:#3d8fc4;--tape:#e08a2e;--shadow:none}}
@@ -200,7 +204,7 @@ ul.help li,ol.help li{margin-bottom:6px;font-size:14px}
 <script>
 'use strict';
 const PROMO = { url: '', label: '高機能版はこちら' };
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const APP = 'memori-hakase';
 const KEY = APP + ':v1';
 
