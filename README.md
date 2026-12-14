@@ -92,7 +92,7 @@ Android の Chrome、iPhone / iPad の Safari、パソコンの Chrome / Edge / 
 
 ## 関連リンク
 
-- 作品一覧（Notion）：準備中
+- 作品一覧（Notion）：https://unmarred-tailor-a76.notion.site/41e82b7a5046815d92c5caa2932b3dae?p=43382b7a50468119a115f1709e3e6778&pm=s
 - 高機能版（km と道のり、温度計・グラフの目盛り、0.1L などの小数、印刷用プリント）：準備中
 
 ## 利用条件
